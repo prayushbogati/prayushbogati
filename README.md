@@ -1,4 +1,4 @@
 # Hello, world!
 ## Get in touch
 - [LinkedIn](https://www.linkedin.com/in/prayush-bogati-45a440323/)
-- Email at prayush498@gmail.com
+- <details>Email at <summary>prayush498@gmail.com</summary></details>
